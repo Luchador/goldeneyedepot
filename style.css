@@ -2794,6 +2794,52 @@ hero-panel-img a:hover img{
 	padding-bottom: 12px;
 }
 
+/* Unused textures: each pair reserves a complete row. */
+.texture-grid {
+	--tile: 256px;
+	--gap: 20px;
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, var(--tile)));
+	justify-content: start;
+	gap: var(--gap);
+	padding-bottom: 12px;
+}
+
+.texture-grid .texture-pair {
+	grid-column: 1 / -1;
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, var(--tile)));
+	justify-content: start;
+	gap: var(--gap);
+}
+
+.texture-grid figure {
+	display: grid;
+	grid-template-rows: var(--tile) minmax(3.9em, auto);
+	row-gap: 8px;
+	min-width: 0;
+	margin: 0;
+}
+
+.texture-grid img {
+	width: 100%;
+	height: 100%;
+	min-width: 0;
+	min-height: 0;
+	object-fit: contain;
+	image-rendering: pixelated;
+	border: 0;
+}
+
+.texture-grid figcaption {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	font-size: 0.9rem;
+	line-height: 1.3;
+	overflow-wrap: anywhere;
+}
+
 .video-center {
 	text-align: center;
 }
